@@ -32,6 +32,11 @@
   code{font-family:var(--mono);font-size:.86em;background:var(--surface-2);
     border:1px solid var(--line);border-radius:5px;padding:.08em .4em}
 
+  /* ---------- source banner ---------- */
+  .srcbanner{background:var(--clay-bg);border-bottom:1px solid var(--line)}
+  .srcbanner .wrap{padding:9px 24px;font-size:12.5px;color:var(--ink);line-height:1.6}
+  .srcbanner a{font-weight:700;text-decoration:underline}
+
   /* ---------- top bar + tabs ---------- */
   .topbar{position:sticky;top:0;z-index:50;background:rgba(244,242,236,.9);
     backdrop-filter:saturate(150%) blur(12px);border-bottom:1px solid var(--line)}
@@ -512,6 +517,8 @@
 </style>
 </head>
 <body>
+
+<div class="srcbanner"><div class="wrap">📖 原始課程：<a href="https://anthropic.skilljar.com/claude-with-the-anthropic-api" target="_blank" rel="noopener">Building with the Claude API</a>（Anthropic Academy）—— 本站為個人學習筆記整理，非官方內容，如有出入請以原課程為準。</div></div>
 
 <div class="topbar">
   <div class="wrap brandrow">

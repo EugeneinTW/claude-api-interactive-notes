@@ -1,5 +1,8 @@
 # Claude API 互動學習中心
 
+> 📖 原始課程：[Building with the Claude API](https://anthropic.skilljar.com/claude-with-the-anthropic-api)（Anthropic Academy）
+> 本專案為**個人學習筆記**整理，非官方內容，如有出入請以原課程為準。
+
 把 Anthropic Academy 課程「[Building with the Claude API](https://anthropic.skilljar.com/claude-with-the-anthropic-api)」（96 堂課）的個人筆記，整理成一個可互動的單頁網站。
 
 - 9 個主題頁籤，對應課程的 9 大章節
